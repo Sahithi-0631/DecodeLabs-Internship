@@ -1,0 +1,57 @@
+# Logic Trap Test Cases
+
+## Test 1: Bat and Ball
+
+Question:
+
+A bat and a ball cost $1.10 in total.
+
+The bat costs $1 more than the ball.
+
+How much does the ball cost?
+
+Expected Answer:
+
+$0.05
+
+## Test 2: Apples
+
+Question:
+
+If there are 3 apples and you take away 2,
+how many apples do you have?
+
+Expected Answer:
+
+2
+
+## Test 3: Sheep
+
+Question:
+
+A farmer has 17 sheep.
+
+All but 9 die.
+
+How many remain?
+
+Expected Answer:
+
+9
+
+## Test 4: Family Logic
+
+Question:
+
+Mary's father has five daughters.
+
+Nana
+Nene
+Nini
+Nono
+
+What is the name of the fifth daughter?
+
+Expected Answer:
+
+Mary

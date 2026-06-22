@@ -1,0 +1,351 @@
+# Examples for Structured Data Extraction
+
+# Example 1 – Product Not Delivered
+
+## Input
+
+Hi, my name is Rahul Sharma.
+I ordered a Samsung Galaxy M14 last week.
+My order number is ORD1001.
+The package has still not been delivered.
+
+## Output
+
+json
+{
+  "customer_name": "Rahul Sharma",
+  "order_id": "ORD1001",
+  "product": "Samsung Galaxy M14",
+  "issue": "Product not delivered"
+}
+
+# Example 2 – Damaged Product
+
+## Input
+
+Hello, I'm Priya.
+I purchased Sony headphones.
+Order ID ORD2002.
+The left side speaker is not working.
+
+## Output
+
+json
+{
+  "customer_name": "Priya",
+  "order_id": "ORD2002",
+  "product": "Sony headphones",
+  "issue": "Damaged product"
+}
+# Example 3 – Wrong Product Received
+
+## Input
+
+My name is Arjun.
+Order number ORD3003.
+I ordered a blue shirt but received a black shirt.
+
+## Output
+
+json
+{
+  "customer_name": "Arjun",
+  "order_id": "ORD3003",
+  "product": "Blue Shirt",
+  "issue": "Wrong product received"
+}
+# Example 4 – Missing Order ID
+
+## Input
+
+Hi, this is Sneha.
+I ordered a smartwatch.
+The watch screen is broken.
+
+## Output
+
+json
+{
+  "customer_name": "Sneha",
+  "order_id": null,
+  "product": "Smartwatch",
+  "issue": "Broken screen"
+}
+
+# Example 5 – Refund Request
+
+## Input
+
+Hello Support,
+
+I'm Kiran.
+I bought a laptop.
+
+Order ID ORD4004.
+
+The device overheats constantly and I'd like a refund.
+
+## Output
+
+json
+{
+  "customer_name": "Kiran",
+  "order_id": "ORD4004",
+  "product": "Laptop",
+  "issue": "Refund requested due to overheating"
+}
+
+# Example 6 – Mixed and Messy Customer Message
+
+## Input
+
+Hey team,
+
+Really disappointed.
+
+Received my phone yesterday,
+order no ORD5005.
+
+Camera isn't working at all.
+
+My name is Sai.
+
+Please help.
+
+## Output
+
+json
+{
+  "customer_name": "Sai",
+  "order_id": "ORD5005",
+  "product": "Phone",
+  "issue": "Camera not working"
+}
+# Example 7 – Delivery Delay
+
+## Input
+
+Hi,
+
+This is Neha Gupta.
+
+Order ID ORD6006.
+
+I ordered a pressure cooker 10 days ago.
+
+Tracking shows no movement.
+
+## Output
+
+json
+{
+  "customer_name": "Neha Gupta",
+  "order_id": "ORD6006",
+  "product": "Pressure Cooker",
+  "issue": "Delivery delay"
+}
+
+# Example 8 – Wrong Size Received
+
+## Input
+
+I'm Rohit.
+
+Order number ORD7007.
+
+I bought a medium-sized jacket.
+
+The delivered jacket is extra small.
+
+## Output
+
+json
+{
+  "customer_name": "Rohit",
+  "order_id": "ORD7007",
+  "product": "Jacket",
+  "issue": "Incorrect size received"
+}
+# Example 9 – Defective Electronics
+
+## Input
+
+Hello,
+
+My name is Ayesha.
+
+I purchased a Dell laptop.
+
+Order ID ORD8008.
+
+The laptop shuts down automatically every few minutes.
+
+## Output
+
+json
+{
+  "customer_name": "Ayesha",
+  "order_id": "ORD8008",
+  "product": "Dell Laptop",
+  "issue": "Device shutting down automatically"
+}
+# Example 10 – Missing Items in Package
+
+## Input
+
+Hi Support,
+
+I am Vikram.
+
+Order number ORD9009.
+
+I ordered a kitchen set that included 6 bowls.
+
+Only 4 bowls were delivered.
+
+## Output
+
+json
+{
+  "customer_name": "Vikram",
+  "order_id": "ORD9009",
+  "product": "Kitchen Set",
+  "issue": "Missing items in package"
+}
+
+# Example 11 – Duplicate Payment
+
+## Input
+
+Hello,
+
+My name is Kavya.
+
+Order ID ORD1010.
+
+While placing my order for a smartwatch, my account was charged twice.
+
+## Output
+
+```json
+{
+  "customer_name": "Kavya",
+  "order_id": "ORD1010",
+  "product": "Smartwatch",
+  "issue": "Duplicate payment"
+}
+
+# Example 12 – Product Quality Issue
+
+## Input
+
+Hi,
+
+I'm Ramesh.
+
+Order number ORD1111.
+
+I purchased sports shoes.
+
+The sole came off after just two days of use.
+
+## Output
+
+json
+{
+  "customer_name": "Ramesh",
+  "order_id": "ORD1111",
+  "product": "Sports Shoes",
+  "issue": "Poor product quality"
+}
+# Example 13 – Package Delivered to Wrong Address
+
+## Input
+
+Hello Team,
+
+This is Meera.
+
+Order ID ORD1212.
+
+Tracking says delivered, but the package was sent to the wrong address.
+
+## Output
+
+```json
+{
+  "customer_name": "Meera",
+  "order_id": "ORD1212",
+  "product": null,
+  "issue": "Delivered to wrong address"
+}
+
+# Example 14 – Book Order with Damaged Pages
+
+## Input
+
+Hi,
+
+My name is Aditya.
+
+Order number ORD1313.
+
+I ordered a programming book.
+
+Several pages are torn and unreadable.
+
+## Output
+
+json
+{
+  "customer_name": "Aditya",
+  "order_id": "ORD1313",
+  "product": "Programming Book",
+  "issue": "Damaged product"
+}
+```
+
+---
+
+# Example 15 – Mobile Charger Not Working
+
+## Input
+
+Hello,
+
+I am Pooja.
+
+Order ID ORD1414.
+
+The charger that came with my phone is not working.
+
+## Output
+
+json
+{
+  "customer_name": "Pooja",
+  "order_id": "ORD1414",
+  "product": "Phone Charger",
+  "issue": "Accessory not working"
+}
+
+Summary
+
+These examples demonstrate:
+
+1. Product not delivered
+2. Damaged product
+3. Wrong product received
+4. Missing information handling
+5. Refund requests
+6. Delivery delays
+7. Wrong size received
+8. Defective electronics
+9. Missing package items
+10. Duplicate payments
+11. Product quality issues
+12. Wrong address deliveries
+13. Damaged books
+14. Faulty accessories
+
+The examples help the LLM learn the expected JSON structure through Few-Shot Prompting.

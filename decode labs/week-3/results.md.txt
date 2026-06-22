@@ -1,0 +1,91 @@
+# Test Results
+
+## Test Case 1
+
+Question:
+
+What is the minimum attendance required to write semester exams?
+
+Output:
+
+Answer:
+75%
+
+Citation:
+Paragraph 1
+
+---
+
+## Test Case 2
+
+Question:
+
+What are the library timings?
+
+Output:
+
+Answer:
+8:00 AM to 8:00 PM
+
+Citation:
+Paragraph 2
+
+---
+
+## Test Case 3
+
+Question:
+
+How many books can a student borrow?
+
+Output:
+
+Answer:
+A maximum of three books.
+
+Citation:
+Paragraph 3
+
+---
+
+## Test Case 4
+
+Question:
+
+When are aptitude training sessions conducted?
+
+Output:
+
+Answer:
+Every Saturday.
+
+Citation:
+Paragraph 4
+
+---
+
+## Test Case 5
+
+Question:
+
+Does the college provide Wi-Fi?
+
+Output:
+
+Answer:
+Yes, free Wi-Fi is available for all enrolled students across the campus.
+
+Citation:
+Paragraph 6
+
+---
+
+## Test Case 6
+
+Question:
+
+What is the hostel fee?
+
+Output:
+
+Information Not Found

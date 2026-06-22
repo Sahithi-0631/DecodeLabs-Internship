@@ -1,0 +1,79 @@
+# Test Questions
+
+## Question 1
+
+What is the minimum attendance required to write semester exams?
+
+Expected Answer:
+
+75%
+
+Citation:
+
+Paragraph 1
+
+---
+
+## Question 2
+
+What are the library timings?
+
+Expected Answer:
+
+8:00 AM to 8:00 PM
+
+Citation:
+
+Paragraph 2
+
+---
+
+## Question 3
+
+How many books can a student borrow?
+
+Expected Answer:
+
+3 books
+
+Citation:
+
+Paragraph 3
+
+---
+
+## Question 4
+
+When are aptitude training sessions conducted?
+
+Expected Answer:
+
+Every Saturday
+
+Citation:
+
+Paragraph 4
+
+---
+
+## Question 5
+
+Does the college provide Wi-Fi?
+
+Expected Answer:
+
+Yes
+
+Citation:
+
+Paragraph 6
+
+---
+
+## Question 6
+
+What is the hostel fee?
+
+Expected Answer:
+
+Information Not Found

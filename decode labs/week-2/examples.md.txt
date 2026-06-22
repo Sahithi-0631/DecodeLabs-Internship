@@ -1,0 +1,31 @@
+# Additional Problems
+
+## Problem 1
+
+A train travels 60 km per hour.
+
+How far will it travel in 4 hours?
+
+Expected Answer:
+
+240 km
+
+## Problem 2
+
+A rectangle has length 8 cm and width 5 cm.
+
+Find its area.
+
+Expected Answer:
+
+40 cm²
+
+## Problem 3
+
+A shopkeeper buys a pen for ₹20 and sells it for ₹30.
+
+What is the profit?
+
+Expected Answer:
+
+₹10

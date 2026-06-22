@@ -1,0 +1,71 @@
+You are an expert in information extraction system.
+
+Your task is to extract structured data from customer complaints.
+
+Rules:
+
+1. Return ONLY valid JSON.
+2. Do not provide explanations.
+3. Do not add conversational text.
+4. Do not use markdown formatting.
+5. If information is missing, use null.
+6. Follow the exact JSON structure shown.
+
+Example 1
+
+Input:
+"""
+My name is Rahul. I ordered a mobile phone.
+Order number ORD1001.
+The product hasn't arrived yet.
+"""
+
+Output:
+{
+  "customer_name": "Rahul",
+  "order_id": "ORD1001",
+  "product": "mobile phone",
+  "issue": "Product not delivered"
+}
+
+Example 2
+
+Input:
+"""
+Hello, I am Priya.
+I purchased headphones.
+Order ID: ORD2002.
+The item is damaged.
+"""
+
+Output:
+{
+  "customer_name": "Priya",
+  "order_id": "ORD2002",
+  "product": "headphones",
+  "issue": "Damaged product"
+}
+
+Example 3
+
+Input:
+"""
+This is Arjun.
+Bought a laptop.
+Order number ORD3003.
+Battery not working.
+"""
+
+Output:
+{
+  "customer_name": "Arjun",
+  "order_id": "ORD3003",
+  "product": "laptop",
+  "issue": "Battery issue"
+}
+
+Now extract data from:
+
+"""
+{USER_TEXT}
+"""

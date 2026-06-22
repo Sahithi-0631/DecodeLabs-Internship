@@ -1,0 +1,147 @@
+# Week 1 Project Report
+
+## Project Title
+
+Structured Data Extraction from Unstructured Text using Prompt Engineering
+
+---
+
+## Objective
+
+The objective of this project is to design a prompt that enables a Large Language Model (LLM) to extract important information from messy, unstructured customer complaints and convert it into a valid JSON format.
+
+---
+
+## Problem Statement
+
+Customer complaints are often written in natural language and contain information in different formats.
+
+Example:
+
+"Hi, my name is Rahul. I ordered a mobile phone. Order number ORD1001. The product has not been delivered."
+
+Such text is difficult for automated systems to process directly.
+
+The goal is to convert this unstructured text into a structured JSON format.
+
+---
+
+## Expected JSON Format
+
+json
+{
+  "customer_name": "",
+  "order_id": "",
+  "product": "",
+  "issue": ""
+}
+
+
+## Prompt Engineering Techniques Used
+
+### 1. Delimiters
+
+Triple quotation marks (`"""`) were used to clearly separate instructions from user input.
+
+Example:
+
+```text
+Input:
+"""
+Customer complaint text here
+"""
+
+This prevents confusion between instructions and data.
+
+### 2. Few-Shot Prompting
+
+Multiple Input/Output examples were provided inside the prompt.
+
+These examples teach the model the exact structure and format expected.
+
+Examples included:
+
+- Product not delivered
+- Damaged product
+- Wrong product received
+- Delivery delay
+- Refund request
+- Missing information
+
+### 3. Deterministic Formatting
+
+The prompt explicitly instructs the model to:
+
+- Return only JSON
+- Avoid explanations
+- Avoid conversational text
+- Avoid markdown formatting
+
+This ensures consistent outputs.
+
+### 4. Temperature Control
+
+Temperature was set to 0.
+
+Reason:
+
+A low temperature reduces randomness and improves consistency when generating structured outputs.
+
+## Sample Test Case
+
+### Input
+
+Text:
+Hello,
+
+My name is Sai.
+
+Order number ORD5005.
+
+I ordered a smartphone.
+
+The camera is not working.
+### Output
+json
+{
+  "customer_name": "Sai",
+  "order_id": "ORD5005",
+  "product": "Smartphone",
+  "issue": "Camera not working"
+}
+
+## Results
+
+The prompt successfully extracted:
+
+- Customer Name
+- Order ID
+- Product Information
+- Customer Issue
+
+and converted the information into valid JSON format.
+
+## Challenges Faced
+
+1. Handling messy customer messages.
+2. Handling missing information.
+3. Preventing extra text in the output.
+4. Maintaining a consistent JSON structure.
+
+## Learning Outcomes
+
+Through this project, I learned:
+
+- Prompt Engineering fundamentals
+- Delimiter usage
+- Few-Shot Prompting
+- Structured data extraction
+- JSON formatting
+- Temperature control
+- LLM output constraints
+
+## Conclusion
+
+This project demonstrates how Prompt Engineering techniques can be used to transform unstructured customer complaints into structured JSON data.
+
+The combination of delimiters, few-shot examples, deterministic instructions, and temperature control significantly improves the consistency and reliability of LLM outputs.

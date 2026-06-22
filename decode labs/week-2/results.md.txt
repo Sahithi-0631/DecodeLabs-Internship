@@ -1,0 +1,48 @@
+# Results
+
+## Test 1
+
+Input:
+
+A bat and a ball cost $1.10 in total.
+The bat costs $1 more than the ball.
+
+Output:
+
+Problem Understanding:
+Need to determine individual prices.
+
+Reasoning Summary:
+Let ball = x
+Bat = x + 1
+
+x + x + 1 = 1.10
+2x = 0.10
+x = 0.05
+
+Verification:
+0.05 + 1.05 = 1.10
+
+Final Answer:
+$0.05
+
+## Test 2
+
+Input:
+
+If there are 3 apples and you take away 2,
+how many apples do you have?
+
+Output:
+
+Problem Understanding:
+The question asks how many apples you possess after taking them.
+
+Reasoning Summary:
+You take away 2 apples.
+
+Verification:
+Possession equals apples taken.
+
+Final Answer:
+2
